@@ -1,0 +1,38 @@
+# Dependencies and generated output
+node_modules/
+target/
+dist/
+build/
+coverage/
+.vite/
+
+# Editor, operating system and local agent state
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+*.iml
+.DS_Store
+Thumbs.db
+.codex/
+
+# Local configuration and credentials
+.env
+.env.*
+.npmrc
+settings.xml
+*.pem
+*.key
+*.p12
+*.jks
+
+# Temporary files and test output
+*.log
+*.tmp
+*.swp
+*.tsbuildinfo
+tmp/
+test-results/
+playwright-report/
+playwright/.cache/
