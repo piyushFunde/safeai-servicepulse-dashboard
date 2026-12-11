@@ -113,7 +113,3 @@ Run `npm run build` from `frontend` to produce static assets in `frontend/dist/`
 ## Known limitations
 
 The API holds a startup snapshot in memory and returns matching source records in one response. This suits the assignment-sized file. Rebuild and restart after editing the dataset. Missing-day checks assume each observed service is expected throughout the dataset span. Weekly thresholds can miss shorter incidents, and aggregate observations cannot establish causation.
-
-## With more time
-
-I would add a committed browser regression test that starts the stack, selects a service and date, and reconciles the visible KPI and chart tooltip with the API. That would catch UI-to-API integration regressions alongside the JUnit suite.
